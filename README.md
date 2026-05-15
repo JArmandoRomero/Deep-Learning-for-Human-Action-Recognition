@@ -111,7 +111,7 @@ Potential future work includes:
 
 # Author
 
-Your Name
+Jarrod Romero
 
 ---
 
